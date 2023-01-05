@@ -1,6 +1,7 @@
 Welcome to the airbnb_denver wiki!
 
 <h1>Which Airbnb hosts would most likely need a cleaning service?</h1>
+<img width="250" alt="Screenshot 2023-01-04 at 2 10 05 PM" src="https://user-images.githubusercontent.com/114360846/210884901-3c99a898-c186-4c2f-a1ce-9c17d372e380.png">
 
 <h2>Scenario</h2>
 My friend has a cleaning business in Denver, CO. He is trying to generate leads for Airbnb hosts who would be the most likely to want to hire his cleaning service. To do this, I ran two separate queries to determine which Airbnb hosts have the:
